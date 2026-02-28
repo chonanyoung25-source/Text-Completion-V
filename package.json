@@ -1,0 +1,13 @@
+{
+    "name": "text-completion-v",
+    "version": "1.0.0",
+    "description": "준동사 학습 웹페이지",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
